@@ -1419,7 +1419,7 @@
       "entity_type": "IAE",
       "name": "First Gym Workout 20261125",
       "platform": "IOS",
-      "state": "APPROVED"
+      "state": "PUBLISHED"
     },
     "IAE:6837228700": {
       "app_id": "6808559218",
@@ -1439,8 +1439,8 @@
       "entity_type": "IAE",
       "name": "Black Friday Gym Kickoff 2026",
       "platform": "IOS",
-      "state": "APPROVED"
+      "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-11-29T11:27:14.890175+00:00"
+  "updated_at": "2026-11-29T19:29:20.966297+00:00"
 }
