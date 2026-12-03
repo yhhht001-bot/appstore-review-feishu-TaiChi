@@ -52,7 +52,7 @@
     },
     "APP_VERSION:13a9bbde-52ac-4df3-b6cf-4c7c2478cf10": {
       "app_id": "6832877810",
-      "app_name": "Gym Beginner Workouts: Viamot",
+      "app_name": "Viamot Gym Workout Planner",
       "bundle_id": "com.gymplanner.viamot.yuanqifitness",
       "entity_id": "13a9bbde-52ac-4df3-b6cf-4c7c2478cf10",
       "entity_type": "APP_VERSION",
@@ -132,7 +132,7 @@
     },
     "APP_VERSION:40769406-ef5f-43c6-a5f9-5039047935dc": {
       "app_id": "6832877810",
-      "app_name": "Gym Beginner Workouts: Viamot",
+      "app_name": "Viamot Gym Workout Planner",
       "bundle_id": "com.gymplanner.viamot.yuanqifitness",
       "entity_id": "40769406-ef5f-43c6-a5f9-5039047935dc",
       "entity_type": "APP_VERSION",
@@ -1309,7 +1309,7 @@
       "entity_type": "IAE",
       "name": "Healthy Body Workshop",
       "platform": "IOS",
-      "state": "PAST"
+      "state": "ARCHIVED"
     },
     "IAE:6803841996": {
       "app_id": "6758745743",
@@ -1453,7 +1453,7 @@
     },
     "IAE:6836779698": {
       "app_id": "6832877810",
-      "app_name": "Gym Beginner Workouts: Viamot",
+      "app_name": "Viamot Gym Workout Planner",
       "bundle_id": "com.gymplanner.viamot.yuanqifitness",
       "entity_id": "6836779698",
       "entity_type": "IAE",
@@ -1473,7 +1473,7 @@
     },
     "IAE:6837231557": {
       "app_id": "6832877810",
-      "app_name": "Gym Beginner Workouts: Viamot",
+      "app_name": "Viamot Gym Workout Planner",
       "bundle_id": "com.gymplanner.viamot.yuanqifitness",
       "entity_id": "6837231557",
       "entity_type": "IAE",
@@ -1482,5 +1482,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-02T13:11:41.749773+00:00"
+  "updated_at": "2026-12-03T15:59:31.783176+00:00"
 }
