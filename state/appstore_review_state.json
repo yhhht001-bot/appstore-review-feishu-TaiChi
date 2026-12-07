@@ -458,7 +458,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.1.1",
       "platform": "IOS",
-      "state": "PENDING_DEVELOPER_RELEASE"
+      "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
     "APP_VERSION:c14783cd-3484-4ccf-900f-89ab4233d3ab": {
       "app_id": "6758745743",
@@ -1482,5 +1482,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-06T22:26:08.709173+00:00"
+  "updated_at": "2026-12-07T03:42:51.613084+00:00"
 }
