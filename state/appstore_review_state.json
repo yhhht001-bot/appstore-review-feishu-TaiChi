@@ -200,6 +200,16 @@
       "platform": "IOS",
       "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
+    "APP_VERSION:5a43325e-a97b-4bce-b815-ab019d9fb9d9": {
+      "app_id": "6808559218",
+      "app_name": "Flourish Walking Step Counter",
+      "bundle_id": "com.walkingforseniors.yuanqifitness",
+      "entity_id": "5a43325e-a97b-4bce-b815-ab019d9fb9d9",
+      "entity_type": "APP_VERSION",
+      "name": "1.1.2",
+      "platform": "IOS",
+      "state": "PREPARE_FOR_SUBMISSION"
+    },
     "APP_VERSION:5a88a911-cc5f-416f-8a5f-8dc3f78b5fe4": {
       "app_id": "6758745743",
       "app_name": "Tai Chi for Seniors Beginners",
@@ -312,7 +322,7 @@
     },
     "APP_VERSION:862a46c1-89ff-48ec-adb8-5077c30d6413": {
       "app_id": "6808559218",
-      "app_name": "Walking for Seniors: Flourish",
+      "app_name": "Flourish Walking Step Counter",
       "bundle_id": "com.walkingforseniors.yuanqifitness",
       "entity_id": "862a46c1-89ff-48ec-adb8-5077c30d6413",
       "entity_type": "APP_VERSION",
@@ -452,7 +462,7 @@
     },
     "APP_VERSION:be631909-c401-4111-a778-c02fad6b8ea5": {
       "app_id": "6808559218",
-      "app_name": "Walking for Seniors: Flourish",
+      "app_name": "Flourish Walking Step Counter",
       "bundle_id": "com.walkingforseniors.yuanqifitness",
       "entity_id": "be631909-c401-4111-a778-c02fad6b8ea5",
       "entity_type": "APP_VERSION",
@@ -472,7 +482,7 @@
     },
     "APP_VERSION:c52b23cc-b13e-4021-aa2a-3ba09636cc80": {
       "app_id": "6808559218",
-      "app_name": "Walking for Seniors: Flourish",
+      "app_name": "Flourish Walking Step Counter",
       "bundle_id": "com.walkingforseniors.yuanqifitness",
       "entity_id": "c52b23cc-b13e-4021-aa2a-3ba09636cc80",
       "entity_type": "APP_VERSION",
@@ -522,7 +532,7 @@
     },
     "APP_VERSION:dd6d256e-3819-41f6-95ac-b13564c6bac2": {
       "app_id": "6808559218",
-      "app_name": "Walking for Seniors: Flourish",
+      "app_name": "Flourish Walking Step Counter",
       "bundle_id": "com.walkingforseniors.yuanqifitness",
       "entity_id": "dd6d256e-3819-41f6-95ac-b13564c6bac2",
       "entity_type": "APP_VERSION",
@@ -1463,7 +1473,7 @@
     },
     "IAE:6837228700": {
       "app_id": "6808559218",
-      "app_name": "Walking for Seniors: Flourish",
+      "app_name": "Flourish Walking Step Counter",
       "bundle_id": "com.walkingforseniors.yuanqifitness",
       "entity_id": "6837228700",
       "entity_type": "IAE",
@@ -1482,5 +1492,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-08T03:58:12.784613+00:00"
+  "updated_at": "2026-12-08T15:17:19.958644+00:00"
 }
