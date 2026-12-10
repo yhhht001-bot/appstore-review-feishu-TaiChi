@@ -16,9 +16,9 @@
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "0aae27b7-2b88-4bab-914f-d4df2d7d8cbc",
       "entity_type": "APP_VERSION",
-      "name": "1.1.4",
+      "name": "1.2.0",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
     "APP_VERSION:0ddcdd7b-4d5f-4ee8-bd57-81ab5e219dee": {
       "app_id": "6758745743",
@@ -1349,7 +1349,7 @@
       "entity_type": "IAE",
       "name": "Relax and Breathe Now",
       "platform": "IOS",
-      "state": "PAST"
+      "state": "ARCHIVED"
     },
     "IAE:6827071467": {
       "app_id": "6758745743",
@@ -1490,7 +1490,47 @@
       "name": "Black Friday Gym Kickoff 2026",
       "platform": "IOS",
       "state": "PUBLISHED"
+    },
+    "IAE:6845625239": {
+      "app_id": "6812701733",
+      "app_name": "Health, Recovery Tracker: Ezly",
+      "bundle_id": "com.healthdata.ezly.yuanqifitness",
+      "entity_id": "6845625239",
+      "entity_type": "IAE",
+      "name": "Ezly Christmas 2026",
+      "platform": "IOS",
+      "state": "DRAFT"
+    },
+    "IAE:6845693793": {
+      "app_id": "6758745743",
+      "app_name": "Tai Chi for Seniors Beginners",
+      "bundle_id": "com.taichisenior.yuanqifitness",
+      "entity_id": "6845693793",
+      "entity_type": "IAE",
+      "name": "New Year Tai Chi Challenge 2027",
+      "platform": "IOS",
+      "state": "DRAFT"
+    },
+    "IAE:6845693934": {
+      "app_id": "6758745743",
+      "app_name": "Tai Chi for Seniors Beginners",
+      "bundle_id": "com.taichisenior.yuanqifitness",
+      "entity_id": "6845693934",
+      "entity_type": "IAE",
+      "name": "Christmas Tai Chi Challenge 2026",
+      "platform": "IOS",
+      "state": "DRAFT"
+    },
+    "IAE:6845707631": {
+      "app_id": "6767155434",
+      "app_name": "Lazy Workout For Beginners Fit",
+      "bundle_id": "com.seniorchairyoga.yuanqifitness",
+      "entity_id": "6845707631",
+      "entity_type": "IAE",
+      "name": "Christmas Chair Yoga 2026",
+      "platform": "IOS",
+      "state": "DRAFT"
     }
   },
-  "updated_at": "2026-12-10T04:24:41.073186+00:00"
+  "updated_at": "2026-12-10T19:59:30.758025+00:00"
 }
