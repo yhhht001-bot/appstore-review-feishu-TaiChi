@@ -1499,7 +1499,7 @@
       "entity_type": "IAE",
       "name": "Ezly Christmas 2026",
       "platform": "IOS",
-      "state": "DRAFT"
+      "state": "WAITING_FOR_REVIEW"
     },
     "IAE:6845693793": {
       "app_id": "6758745743",
@@ -1529,8 +1529,18 @@
       "entity_type": "IAE",
       "name": "Christmas Chair Yoga 2026",
       "platform": "IOS",
+      "state": "WAITING_FOR_REVIEW"
+    },
+    "IAE:6845883259": {
+      "app_id": "6832877810",
+      "app_name": "Viamot Gym Workout Planner",
+      "bundle_id": "com.gymplanner.viamot.yuanqifitness",
+      "entity_id": "6845883259",
+      "entity_type": "IAE",
+      "name": "Christmas Gym Workout Challenge 2026",
+      "platform": "IOS",
       "state": "DRAFT"
     }
   },
-  "updated_at": "2026-12-10T19:59:30.758025+00:00"
+  "updated_at": "2026-12-11T10:05:35.659365+00:00"
 }
