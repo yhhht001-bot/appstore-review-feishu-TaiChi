@@ -1539,7 +1539,7 @@
       "entity_type": "IAE",
       "name": "Christmas Gym Workout Challenge 2026",
       "platform": "IOS",
-      "state": "APPROVED"
+      "state": "PUBLISHED"
     },
     "IAE:6846217277": {
       "app_id": "6808559218",
@@ -1549,8 +1549,8 @@
       "entity_type": "IAE",
       "name": "Flourish Christmas 2026",
       "platform": "IOS",
-      "state": "DRAFT"
+      "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-12T03:35:18.205573+00:00"
+  "updated_at": "2026-12-12T19:15:10.590039+00:00"
 }
