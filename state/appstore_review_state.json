@@ -138,7 +138,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.0.1",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:48c960e5-3284-4fb1-a9d3-b17855a0da22": {
       "app_id": "6758745743",
@@ -1509,7 +1509,7 @@
       "entity_type": "IAE",
       "name": "New Year Tai Chi Challenge 2027",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "APPROVED"
     },
     "IAE:6845693934": {
       "app_id": "6758745743",
@@ -1519,7 +1519,7 @@
       "entity_type": "IAE",
       "name": "Christmas Tai Chi Challenge 2026",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "PUBLISHED"
     },
     "IAE:6845707631": {
       "app_id": "6767155434",
@@ -1529,7 +1529,7 @@
       "entity_type": "IAE",
       "name": "Christmas Chair Yoga 2026",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "PUBLISHED"
     },
     "IAE:6845883259": {
       "app_id": "6832877810",
@@ -1552,5 +1552,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-13T23:59:06.236230+00:00"
+  "updated_at": "2026-12-14T13:37:43.681755+00:00"
 }
