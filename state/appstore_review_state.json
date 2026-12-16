@@ -12,7 +12,7 @@
     },
     "APP_VERSION:0aae27b7-2b88-4bab-914f-d4df2d7d8cbc": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "0aae27b7-2b88-4bab-914f-d4df2d7d8cbc",
       "entity_type": "APP_VERSION",
@@ -102,7 +102,7 @@
     },
     "APP_VERSION:2c0e232c-54d1-4e90-9c5a-2d112b7ed09a": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "2c0e232c-54d1-4e90-9c5a-2d112b7ed09a",
       "entity_type": "APP_VERSION",
@@ -242,7 +242,7 @@
     },
     "APP_VERSION:5d586898-1e38-4dc0-8b06-911b0417cacf": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "5d586898-1e38-4dc0-8b06-911b0417cacf",
       "entity_type": "APP_VERSION",
@@ -282,7 +282,7 @@
     },
     "APP_VERSION:6f72f0e1-dcca-4b40-b984-d775c1b48465": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "6f72f0e1-dcca-4b40-b984-d775c1b48465",
       "entity_type": "APP_VERSION",
@@ -312,7 +312,7 @@
     },
     "APP_VERSION:7991498a-f7cb-425d-bfe7-f6f248fbee87": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "7991498a-f7cb-425d-bfe7-f6f248fbee87",
       "entity_type": "APP_VERSION",
@@ -422,7 +422,7 @@
     },
     "APP_VERSION:aac56989-5a2e-4c62-845b-766433f57991": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "aac56989-5a2e-4c62-845b-766433f57991",
       "entity_type": "APP_VERSION",
@@ -432,7 +432,7 @@
     },
     "APP_VERSION:afea0cee-6e30-45fd-9c1a-9e9f639da350": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "afea0cee-6e30-45fd-9c1a-9e9f639da350",
       "entity_type": "APP_VERSION",
@@ -448,7 +448,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.7.2",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:b8b96d56-1260-408e-8f52-54e8ed18b84f": {
       "app_id": "6758745743",
@@ -998,18 +998,18 @@
       "state": "APPROVED",
       "version": "1"
     },
-    "GOOGLE_PLAY_RELEASE:com.seniorchairyoga.eab:production:171": {
+    "GOOGLE_PLAY_RELEASE:com.seniorchairyoga.eab:production:172": {
       "app_id": "com.seniorchairyoga.eab",
       "app_name": "Chair Yoga",
       "bundle_id": "com.seniorchairyoga.eab",
-      "entity_id": "com.seniorchairyoga.eab:production:171",
+      "entity_id": "com.seniorchairyoga.eab:production:172",
       "entity_type": "GOOGLE_PLAY_RELEASE",
-      "name": "171 (1.7.0)",
+      "name": "172 (1.7.2)",
       "platform": "ANDROID",
       "rollout": "-",
       "state": "completed",
       "track": "production",
-      "version": "171"
+      "version": "172"
     },
     "IAE:6759826894": {
       "app_id": "6758745743",
@@ -1453,7 +1453,7 @@
     },
     "IAE:6836696538": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "6836696538",
       "entity_type": "IAE",
@@ -1473,7 +1473,7 @@
     },
     "IAE:6836759832": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "6836759832",
       "entity_type": "IAE",
@@ -1513,7 +1513,7 @@
     },
     "IAE:6845625239": {
       "app_id": "6812701733",
-      "app_name": "Health, Recovery Tracker: Ezly",
+      "app_name": "Ezly Health Monitor Tracking",
       "bundle_id": "com.healthdata.ezly.yuanqifitness",
       "entity_id": "6845625239",
       "entity_type": "IAE",
@@ -1572,5 +1572,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-16T05:08:19.282595+00:00"
+  "updated_at": "2026-12-16T16:12:42.946646+00:00"
 }
