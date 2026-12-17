@@ -178,7 +178,7 @@
       "entity_type": "APP_VERSION",
       "name": "2.6.0",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:4f85b5b9-304a-4a60-a712-8234f26d2d48": {
       "app_id": "6758745743",
@@ -614,6 +614,18 @@
       "state": "APPROVED",
       "version": "1"
     },
+    "CPP:0813e3df-a0cb-43b4-830f-02f92230eebe": {
+      "app_id": "6758745743",
+      "app_name": "Tai Chi for Seniors Beginners",
+      "bundle_id": "com.taichisenior.yuanqifitness",
+      "entity_id": "0813e3df-a0cb-43b4-830f-02f92230eebe",
+      "entity_type": "CPP",
+      "name": "chair taichi_20261217",
+      "parent_id": "cbf194f0-db2c-488e-909a-94344d2c93fe",
+      "platform": "IOS",
+      "state": "READY_FOR_REVIEW",
+      "version": "1"
+    },
     "CPP:087c8dd5-77c1-4b10-86f2-1a9ee582e506": {
       "app_id": "6758745743",
       "app_name": "Tai Chi for Seniors Beginners",
@@ -926,6 +938,18 @@
       "state": "APPROVED",
       "version": "1"
     },
+    "CPP:9b9f556e-44f3-48f8-94da-5c3644b49798": {
+      "app_id": "6758745743",
+      "app_name": "Tai Chi for Seniors Beginners",
+      "bundle_id": "com.taichisenior.yuanqifitness",
+      "entity_id": "9b9f556e-44f3-48f8-94da-5c3644b49798",
+      "entity_type": "CPP",
+      "name": "taichi_20261217",
+      "parent_id": "4f0f5293-d906-461d-80a8-c7767dddedc6",
+      "platform": "IOS",
+      "state": "READY_FOR_REVIEW",
+      "version": "1"
+    },
     "CPP:b2deccae-d267-4970-9a62-9123fef29f0f": {
       "app_id": "6758745743",
       "app_name": "Tai Chi for Seniors Beginners",
@@ -984,6 +1008,18 @@
       "parent_id": "d33b7bdb-0948-4d1f-9c79-4e6e180fc2c8",
       "platform": "IOS",
       "state": "APPROVED",
+      "version": "1"
+    },
+    "CPP:d3eb8740-aecb-4b7e-ae67-439d7c1a6b88": {
+      "app_id": "6758745743",
+      "app_name": "Tai Chi for Seniors Beginners",
+      "bundle_id": "com.taichisenior.yuanqifitness",
+      "entity_id": "d3eb8740-aecb-4b7e-ae67-439d7c1a6b88",
+      "entity_type": "CPP",
+      "name": "taichi walk_20261217",
+      "parent_id": "2d0bf87b-6d9e-4476-8ee1-e9636c38314b",
+      "platform": "IOS",
+      "state": "READY_FOR_REVIEW",
       "version": "1"
     },
     "CPP:e1b8cf27-56df-43a2-b7de-72e28c182f8e": {
@@ -1572,5 +1608,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-17T03:24:10.502996+00:00"
+  "updated_at": "2026-12-17T10:17:40.867260+00:00"
 }
