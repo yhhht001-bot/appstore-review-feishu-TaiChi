@@ -623,7 +623,7 @@
       "name": "chair taichi_20261217",
       "parent_id": "cbf194f0-db2c-488e-909a-94344d2c93fe",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW",
+      "state": "APPROVED",
       "version": "1"
     },
     "CPP:087c8dd5-77c1-4b10-86f2-1a9ee582e506": {
@@ -947,7 +947,7 @@
       "name": "taichi_20261217",
       "parent_id": "4f0f5293-d906-461d-80a8-c7767dddedc6",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW",
+      "state": "APPROVED",
       "version": "1"
     },
     "CPP:b2deccae-d267-4970-9a62-9123fef29f0f": {
@@ -1019,7 +1019,7 @@
       "name": "taichi walk_20261217",
       "parent_id": "2d0bf87b-6d9e-4476-8ee1-e9636c38314b",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW",
+      "state": "APPROVED",
       "version": "1"
     },
     "CPP:e1b8cf27-56df-43a2-b7de-72e28c182f8e": {
@@ -1608,5 +1608,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-18T11:57:03.434230+00:00"
+  "updated_at": "2026-12-18T17:27:37.634599+00:00"
 }
