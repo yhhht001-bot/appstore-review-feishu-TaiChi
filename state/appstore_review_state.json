@@ -1475,7 +1475,7 @@
       "entity_type": "IAE",
       "name": "Black Friday Beginners 2026",
       "platform": "IOS",
-      "state": "PUBLISHED"
+      "state": "PAST"
     },
     "IAE:6836693085": {
       "app_id": "6767155434",
@@ -1608,5 +1608,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-20T07:33:42.502600+00:00"
+  "updated_at": "2026-12-20T14:02:32.568605+00:00"
 }
