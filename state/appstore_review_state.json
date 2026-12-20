@@ -1495,7 +1495,7 @@
       "entity_type": "IAE",
       "name": "Ezly Black Friday 2026",
       "platform": "IOS",
-      "state": "PUBLISHED"
+      "state": "PAST"
     },
     "IAE:6836757151": {
       "app_id": "6758745743",
@@ -1608,5 +1608,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-20T14:02:32.568605+00:00"
+  "updated_at": "2026-12-20T18:42:20.701842+00:00"
 }
