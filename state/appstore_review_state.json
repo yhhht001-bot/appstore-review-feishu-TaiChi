@@ -226,7 +226,7 @@
       "bundle_id": "com.walkingforseniors.yuanqifitness",
       "entity_id": "5a43325e-a97b-4bce-b815-ab019d9fb9d9",
       "entity_type": "APP_VERSION",
-      "name": "1.1.2",
+      "name": "1.2.0",
       "platform": "IOS",
       "state": "PREPARE_FOR_SUBMISSION"
     },
@@ -1636,7 +1636,17 @@
       "name": "Flourish Christmas 2026",
       "platform": "IOS",
       "state": "PUBLISHED"
+    },
+    "IAE:6850130321": {
+      "app_id": "6808559218",
+      "app_name": "Flourish Walking Step Counter",
+      "bundle_id": "com.walkingforseniors.yuanqifitness",
+      "entity_id": "6850130321",
+      "entity_type": "IAE",
+      "name": "Flourish New Year 2027",
+      "platform": "IOS",
+      "state": "WAITING_FOR_REVIEW"
     }
   },
-  "updated_at": "2026-12-21T07:40:43.382495+00:00"
+  "updated_at": "2026-12-21T17:32:42.977488+00:00"
 }
