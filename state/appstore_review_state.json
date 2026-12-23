@@ -1646,27 +1646,7 @@
       "name": "Flourish New Year 2027",
       "platform": "IOS",
       "state": "APPROVED"
-    },
-    "IAE:6850836900": {
-      "app_id": "6758745743",
-      "app_name": "Tai Chi for Seniors Beginners",
-      "bundle_id": "com.taichisenior.yuanqifitness",
-      "entity_id": "6850836900",
-      "entity_type": "IAE",
-      "name": "28-Day Tai Chi Plan",
-      "platform": "IOS",
-      "state": "READY_FOR_REVIEW"
-    },
-    "IAE:6850840166": {
-      "app_id": "6808559218",
-      "app_name": "Flourish Walking Step Counter",
-      "bundle_id": "com.walkingforseniors.yuanqifitness",
-      "entity_id": "6850840166",
-      "entity_type": "IAE",
-      "name": "Flourish Walk to Bloom Challenge 2027",
-      "platform": "IOS",
-      "state": "DRAFT"
     }
   },
-  "updated_at": "2026-12-23T00:59:34.246922+00:00"
+  "updated_at": "2026-12-23T07:02:20.621841+00:00"
 }
