@@ -108,7 +108,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.2.1",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:39b4b83d-ce10-4555-98fe-d99520e2449f": {
       "app_id": "6767155434",
@@ -228,7 +228,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.2.0",
       "platform": "IOS",
-      "state": "PREPARE_FOR_SUBMISSION"
+      "state": "WAITING_FOR_REVIEW"
     },
     "APP_VERSION:5a88a911-cc5f-416f-8a5f-8dc3f78b5fe4": {
       "app_id": "6758745743",
@@ -1648,5 +1648,5 @@
       "state": "APPROVED"
     }
   },
-  "updated_at": "2026-12-23T07:02:20.621841+00:00"
+  "updated_at": "2026-12-23T15:02:25.393639+00:00"
 }
