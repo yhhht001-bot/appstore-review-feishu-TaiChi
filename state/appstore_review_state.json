@@ -108,7 +108,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.2.1",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
     "APP_VERSION:39b4b83d-ce10-4555-98fe-d99520e2449f": {
       "app_id": "6767155434",
@@ -228,7 +228,7 @@
       "entity_type": "APP_VERSION",
       "name": "1.2.0",
       "platform": "IOS",
-      "state": "WAITING_FOR_REVIEW"
+      "state": "READY_FOR_SALE / READY_FOR_DISTRIBUTION"
     },
     "APP_VERSION:5a88a911-cc5f-416f-8a5f-8dc3f78b5fe4": {
       "app_id": "6758745743",
@@ -1515,7 +1515,7 @@
       "entity_type": "IAE",
       "name": "Black Friday Home Fitness 2026",
       "platform": "IOS",
-      "state": "PUBLISHED"
+      "state": "PAST"
     },
     "IAE:6836696538": {
       "app_id": "6812701733",
@@ -1648,5 +1648,5 @@
       "state": "PUBLISHED"
     }
   },
-  "updated_at": "2026-12-24T07:40:58.149476+00:00"
+  "updated_at": "2026-12-24T15:23:20.400545+00:00"
 }
